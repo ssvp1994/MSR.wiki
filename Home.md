@@ -1,4 +1,4 @@
 Welcome to the MSR wiki!
 
 sample test# sample
-[sample pageeee](/second-page)
+[sample pageeee](../wiki/second-page)
